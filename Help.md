@@ -1,4 +1,3 @@
-# Help!
 ### How do i uninstall Lithium?
 1. Open control panel by searching for it in windows search
 2. Click "Uninstall a program" under the "programs" section
